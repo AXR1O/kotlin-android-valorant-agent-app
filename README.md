@@ -29,3 +29,23 @@ This Android application fetches Valorant agent data from the public Valorant AP
 ## Notes
 - Internet permission is declared in AndroidManifest.xml
 - Code contains comments as required by the assignment
+
+# Valorant Agent Android App
+This is my individual project homework for the Mobile Software Development course at Centria University of Applied Sciences.
+
+## Project description
+A native Android application written in Kotlin. It fetches Valorant agent data from the public Valorant API, parses JSON into data classes, and displays the agent list in a RecyclerView.
+
+## Core features
+- Fetch agent data from public internet API
+- Parse JSON into custom Kotlin data classes
+- RecyclerView list with agent portraits
+- Fragment navigation: list fragment + detail fragment
+- Show full agent information when a list item is clicked
+- Custom app icon, application name and UI styling
+
+## Tech stack
+Kotlin | Android Studio | RecyclerView | Fragments | REST API | JSON parsing
+
+## Notes
+This project follows the official assignment requirements: minimum 10 items, fragment-based detail view, custom styling, and image display as bonus requirement.
